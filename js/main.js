@@ -295,12 +295,12 @@ document.addEventListener("DOMContentLoaded", () => {
                     <button class="health-help-close" type="button" aria-label="Cerrar asistente">×</button>
                 </div>
                 <div class="health-help-messages" aria-live="polite">
-                    <div class="health-help-message bot">Hola. Puedo ayudarte a encontrar información, una especialidad o el acceso al portal. No realizo diagnósticos médicos.</div>
+                    <div class="health-help-message bot">Hola. Puedo ayudarte a encontrar información sobre especialidades, servicios, campañas y contacto. No realizo diagnósticos médicos.</div>
                 </div>
                 <div class="health-help-options" aria-label="Consultas rápidas">
-                    <button type="button" data-question="cita">Quiero una cita</button>
                     <button type="button" data-question="especialidad">Ver especialidades</button>
-                    <button type="button" data-question="portal">Ingresar al portal</button>
+                    <button type="button" data-question="servicios">Ver servicios</button>
+                    <button type="button" data-question="campañas">Ver campañas</button>
                     <button type="button" data-question="horario">Horarios y contacto</button>
                 </div>
                 <form class="health-help-form">
@@ -341,12 +341,14 @@ document.addEventListener("DOMContentLoaded", () => {
 
         const reply = (question) => {
             const text = question.toLowerCase();
-            if (/cita|reservar|consulta/.test(text)) return addMessage("Puedes solicitar una cita desde el portal del paciente. Si necesitas orientación previa, revisa las especialidades.", "bot", { href: "portal/portal-paciente.html", label: "Ir al portal" });
+            if (/cita|reservar|consulta/.test(text)) return addMessage("Para consultar sobre la atención y los canales disponibles, comunícate con el centro.", "bot", { href: "contacto.html", label: "Ver contacto" });
             if (/especialidad|cardio|diente|odont|niñ|pediatr|psico|nutri|obstet/.test(text)) return addMessage("Tenemos información sobre Cardiología, Odontología, Pediatría, Psicología, Nutrición y Obstetricia.", "bot", { href: "especialidades.html", label: "Ver especialidades" });
-            if (/portal|dni|resultado|historial/.test(text)) return addMessage("El portal te permite consultar información de atención, citas y datos personales con tu DNI.", "bot", { href: "portal/portal-paciente.html", label: "Ingresar al portal" });
-            if (/horario|hora|contacto|direcci|teléfono|telefono|ubicaci/.test(text)) return addMessage("Revisa nuestros canales de atención y confirma la disponibilidad antes de tu visita.", "bot", { href: "contacto.html", label: "Ver contacto" });
-            if (/dolor|fiebre|sangre|mareo|síntoma|sintoma|medicamento/.test(text)) return addMessage("No puedo evaluar síntomas ni indicar medicamentos. Si el malestar es intenso, repentino o te preocupa, busca atención inmediata. Para orientación no urgente, solicita una cita.", "bot", { href: "portal/portal-paciente.html", label: "Solicitar cita" });
-            return addMessage("Puedo orientarte sobre citas, especialidades, el portal, horarios y contacto. También puedes escribirnos desde Contacto.", "bot", { href: "contacto.html", label: "Ir a contacto" });
+            if (/portal|dni|resultado|historial/.test(text)) return addMessage("Esta página presenta información del centro de salud. Para consultas sobre atención, puedes comunicarte desde nuestra sección de Contacto.", "bot", { href: "contacto.html", label: "Ver contacto" });
+            if (/dolor|fiebre|sangre|mareo|síntoma|sintoma|medicamento/.test(text)) return addMessage("No puedo evaluar síntomas ni indicar medicamentos. Si el malestar es intenso o repentino, busca atención inmediata. Para otras consultas, comunícate con el centro.", "bot", { href: "contacto.html", label: "Ver contacto" });
+            if (/servicio|atenci|prevenci/.test(text)) return addMessage("Puedes conocer los servicios y la orientación general que presenta el centro.", "bot", { href: "servicios.html", label: "Ver servicios" });
+            if (/campaña|campanas|campañas|bienestar|salud sexual/.test(text)) return addMessage("Revisa las campañas informativas de salud disponibles en el sitio.", "bot", { href: "promociones.html", label: "Ver campañas" });
+            if (/horario|hora|contacto|direcci|teléfono|telefono|ubicaci/.test(text)) return addMessage("En Contacto encontrarás nuestros canales, ubicación y horario de atención.", "bot", { href: "contacto.html", label: "Ver contacto" });
+            return addMessage("Puedo orientarte sobre especialidades, servicios, campañas, horarios y contacto.", "bot", { href: "contacto.html", label: "Ir a contacto" });
         };
 
         toggle.addEventListener("click", () => setOpen(panel.hidden));

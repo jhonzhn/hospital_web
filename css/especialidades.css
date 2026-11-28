@@ -52,7 +52,7 @@
 
 .specialty-large-card:hover {
     transform: translateY(-5px);
-    border-color: rgba(8,127,140,.35);
+    border-color: rgba(23,105,224,.35);
     box-shadow: var(--shadow);
 }
 
@@ -65,11 +65,11 @@
 .specialty-large-card h2 { margin: 0; font-size: 1.45rem; }
 .specialty-large-card p { margin: 9px 0 16px; color: var(--muted); font-size: .9rem; line-height: 1.65; }
 .specialty-large-icon { width: 52px; height: 52px; display: grid; place-items: center; flex: 0 0 auto; border-radius: 15px; font-size: 1.25rem; }
-.specialty-large-icon.red { color: #b44445; background: #fff0f0; }
-.specialty-large-icon.purple { color: #7153a0; background: #f2ecfb; }
-.specialty-large-icon.blue { color: #2476a8; background: #e9f5fb; }
-.specialty-large-icon.green { color: #238064; background: #e7f7f0; }
-.specialty-large-icon.orange { color: #a66d1f; background: #fff4e2; }
+.specialty-large-icon.red,
+.specialty-large-icon.purple,
+.specialty-large-icon.blue,
+.specialty-large-icon.green,
+.specialty-large-icon.orange { color: #1769e0; background: #eaf2ff; }
 
 
 .specialty-grid {
@@ -362,7 +362,7 @@
 .modal-concept {
     margin: 18px 0;
     padding: 19px;
-    border: 1px solid rgba(8,127,140,.16);
+    border: 1px solid rgba(23,105,224,.16);
     border-radius: 15px;
     background: #f8fcfc;
 }
@@ -396,7 +396,7 @@
     grid-template-columns: minmax(220px, .8fr) 1.2fr;
     overflow: hidden;
     margin-bottom: 32px;
-    border: 1px solid rgba(8,127,140,.14);
+    border: 1px solid rgba(23,105,224,.14);
     border-radius: 24px;
     background: #fff;
     box-shadow: 0 15px 38px rgba(18,55,61,.08);

@@ -18,23 +18,23 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
     <link
-        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap"
         rel="stylesheet"
     >
 </head>
 
 <body>
 
-<header class="site-header" id="siteHeader">
+<header class="main-header" id="siteHeader">
 
-    <div class="header-inner">
+    <div class="container header-container">
 
-        <a href="index.html" class="brand">
-            <div class="brand-icon">✚</div>
+        <a href="index.html" class="logo" aria-label="Ir al inicio">
+            <div class="logo-icon">✚</div>
 
-            <div class="brand-text">
+            <div class="logo-text">
                 <strong>San Juan de Dios</strong>
-                <small>Centro de Salud</small>
+                <span>Centro de Salud</span>
             </div>
         </a>
 
@@ -62,59 +62,17 @@
                 Contacto
             </a>
 
-            <a
-                href="portal/portal-paciente.html"
-                class="nav-portal"
-            >
-                Portal del paciente
-            </a>
-
         </nav>
 
         <button
-            class="menu-button"
+            class="menu-toggle"
             id="menuToggle"
             type="button"
             aria-label="Abrir menú"
             aria-expanded="false"
         >
-            <span></span>
-            <span></span>
-            <span></span>
+            ☰
         </button>
-
-    </div>
-
-    <div class="mobile-nav" id="mobileNav">
-
-        <a href="index.html">Inicio</a>
-
-        <a href="nosotros.html">
-            Nosotros
-        </a>
-
-        <a href="especialidades.html">
-            Especialidades
-        </a>
-
-        <a href="servicios.html">
-            Servicios
-        </a>
-
-        <a href="promociones.html">
-            Campañas
-        </a>
-
-        <a href="contacto.html">
-            Contacto
-        </a>
-
-        <a
-            href="portal/portal-paciente.html"
-            class="mobile-portal"
-        >
-            Portal del paciente
-        </a>
 
     </div>
 
@@ -156,11 +114,8 @@
                     <span>→</span>
                 </a>
 
-                <a
-                    href="portal/portal-paciente.html"
-                    class="btn btn-secondary"
-                >
-                    Portal del paciente
+                <a href="contacto.html#location-title" class="btn btn-secondary">
+                    Cómo llegar
                 </a>
 
             </div>
@@ -187,8 +142,8 @@
             <div class="hero-image-wrapper">
 
                 <img
-                    src="img/centro-salud-fachada.png"
-                    alt="Fachada del Centro de Salud San Juan de Dios"
+                    src="img/centro-salud-exterior-real.jpeg"
+                    alt="Fachada real del Centro de Salud San Juan de Dios"
                 >
 
                 <div class="hero-floating-card hero-card-one">
@@ -219,7 +174,6 @@
         </div>
 
     </section>
-
 
     <!-- INTRODUCCIÓN -->
 
@@ -422,8 +376,8 @@
         <div class="why-image">
 
             <img
-                src="img/atencion-familiar-ilustrativa.png"
-                alt="Atención familiar ilustrativa"
+                src="img/recorrido-centro-salud-real.jpeg"
+                alt="Recorrido interior del Centro de Salud San Juan de Dios"
             >
 
             <div class="why-image-label">
@@ -675,10 +629,6 @@
             <h3>Información</h3>
 
             <a href="contacto.html">Contacto</a>
-            <a href="portal/portal-paciente.html">
-                Portal del paciente
-            </a>
-
         </div>
 
     </div>

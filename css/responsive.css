@@ -9,9 +9,9 @@
     }
 
     .main-nav > a {
-        padding-left: 9px;
-        padding-right: 9px;
-        font-size: .82rem;
+        padding-left: 8px;
+        padding-right: 8px;
+        font-size: .76rem;
     }
 
     .hero-home {
@@ -43,7 +43,7 @@
         display: none;
     }
 
-    .main-header .header-container { position: relative; min-height: 68px; }
+    .main-header .header-container { position: relative; min-height: 72px; }
     .main-header .menu-toggle { display: grid; place-items: center; }
     .main-header .main-nav.open {
         position: absolute;
@@ -190,14 +190,20 @@
     }
 
     .header-inner {
-        min-height: 68px;
+        min-height: 72px;
     }
 
     .brand-icon {
-        width: 40px;
-        height: 40px;
+        width: 46px;
+        height: 46px;
         border-radius: 12px;
     }
+
+    .brand { gap: 10px; padding-right: 0; border-right: 0; }
+    .main-header .logo { gap: 10px; padding-right: 0; border-right: 0; }
+    .main-header .logo-icon { width: 46px; height: 46px; }
+    .main-header .logo-text strong { font-size: .96rem; }
+    .main-header .logo-text span { font-size: .68rem; }
 
     .brand-text strong {
         font-size: .88rem;
