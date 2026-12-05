@@ -67,6 +67,7 @@
 .specialty-large-icon { width: 52px; height: 52px; display: grid; place-items: center; flex: 0 0 auto; border-radius: 15px; font-size: 1.25rem; }
 .specialty-large-icon.red,
 .specialty-large-icon.purple,
+.specialty-large-icon.violet,
 .specialty-large-icon.blue,
 .specialty-large-icon.green,
 .specialty-large-icon.orange { color: #1769e0; background: #eaf2ff; }

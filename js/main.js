@@ -283,6 +283,14 @@ document.addEventListener("DOMContentLoaded", () => {
     ===================================================== */
 
     if (!window.location.pathname.includes("/portal/")) {
+        const footerBottom = document.querySelector(".site-footer .footer-bottom, .main-footer .footer-bottom");
+        if (footerBottom && !footerBottom.querySelector(".privacy-notice")) {
+            const privacyNotice = document.createElement("span");
+            privacyNotice.className = "privacy-notice";
+            privacyNotice.textContent = "Página informativa: no almacena datos personales.";
+            footerBottom.appendChild(privacyNotice);
+        }
+
         const helpChat = document.createElement("section");
         helpChat.className = "health-help-chat";
         helpChat.innerHTML = `
@@ -305,10 +313,10 @@ document.addEventListener("DOMContentLoaded", () => {
                 </div>
                 <form class="health-help-form">
                     <label class="sr-only" for="healthHelpInput">Escribe tu consulta</label>
-                    <input id="healthHelpInput" type="text" maxlength="220" placeholder="Escribe tu consulta" autocomplete="off">
+                    <input id="healthHelpInput" type="text" maxlength="220" placeholder="Escribe tu consulta" autocomplete="off" spellcheck="false">
                     <button type="submit" aria-label="Enviar consulta"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i></button>
                 </form>
-                <p class="health-help-note">Para una emergencia o malestar grave, busca atención inmediata.</p>
+                <p class="health-help-note">No escribas DNI, diagnósticos ni resultados médicos. Para una emergencia o malestar grave, busca atención inmediata.</p>
             </div>`;
         document.body.appendChild(helpChat);
 
@@ -342,7 +350,7 @@ document.addEventListener("DOMContentLoaded", () => {
         const reply = (question) => {
             const text = question.toLowerCase();
             if (/cita|reservar|consulta/.test(text)) return addMessage("Para consultar sobre la atención y los canales disponibles, comunícate con el centro.", "bot", { href: "contacto.html", label: "Ver contacto" });
-            if (/especialidad|cardio|diente|odont|niñ|pediatr|psico|nutri|obstet/.test(text)) return addMessage("Tenemos información sobre Cardiología, Odontología, Pediatría, Psicología, Nutrición y Obstetricia.", "bot", { href: "especialidades.html", label: "Ver especialidades" });
+            if (/especialidad|cardio|diente|odont|niñ|pediatr|psico|nutri|obstet|farmac|laboratorio|análisis|analisis/.test(text)) return addMessage("Tenemos información sobre Cardiología, Odontología, Pediatría, Psicología, Nutrición, Obstetricia, Farmacia y Laboratorio.", "bot", { href: "especialidades.html", label: "Ver especialidades" });
             if (/portal|dni|resultado|historial/.test(text)) return addMessage("Esta página presenta información del centro de salud. Para consultas sobre atención, puedes comunicarte desde nuestra sección de Contacto.", "bot", { href: "contacto.html", label: "Ver contacto" });
             if (/dolor|fiebre|sangre|mareo|síntoma|sintoma|medicamento/.test(text)) return addMessage("No puedo evaluar síntomas ni indicar medicamentos. Si el malestar es intenso o repentino, busca atención inmediata. Para otras consultas, comunícate con el centro.", "bot", { href: "contacto.html", label: "Ver contacto" });
             if (/servicio|atenci|prevenci/.test(text)) return addMessage("Puedes conocer los servicios y la orientación general que presenta el centro.", "bot", { href: "servicios.html", label: "Ver servicios" });

@@ -1351,6 +1351,10 @@ h3 {
 .contact-form input:focus,
 .contact-form textarea:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(23,105,224,.12); }
 .contact-form-status { min-height: 20px; color: var(--primary); font-size: .84rem; font-weight: 700; }
+.privacy-card { position: relative; }
+.privacy-card-icon { width: 48px; height: 48px; display: grid; place-items: center; margin-bottom: 18px; color: var(--primary); background: var(--primary-light); border-radius: 14px; font-size: 1.5rem; font-weight: 800; }
+.privacy-card p { margin: 10px 0; color: var(--muted); line-height: 1.65; }
+.privacy-card .btn { margin-top: 14px; }
 
 .emergency-section { padding: 0 0 20px; }
 .emergency-card { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 18px; padding: 24px; color: #704313; background: #fff7e7; border: 1px solid #f0d89c; border-radius: 18px; }
@@ -1898,6 +1902,7 @@ h3 {
 .main-footer .footer-column a { font-size: .78rem; }.main-footer .footer-column a:hover { color: var(--white); }
 .main-footer .footer-bottom { padding: 14px 0; border-top: 1px solid rgba(255,255,255,.09); font-size: .72rem; }
 .main-footer .footer-bottom .container { width: min(100% - 40px, var(--container)); margin: auto; }
+.privacy-notice { color: rgba(255,255,255,.7); }
 
 
 /* =========================================================

@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data:; connect-src 'self'; frame-src https://www.google.com https://www.youtube-nocookie.com; form-action 'self'; upgrade-insecure-requests">
     <meta name="description" content="Ponte en contacto con el Centro de Salud San Juan de Dios.">
     <title>Contacto | Centro de Salud San Juan de Dios</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -40,8 +42,7 @@
                     <article class="contact-card"><span class="contact-card-icon">f</span><div><h3>Novedades del centro</h3><p><a class="contact-social-link" href="https://www.facebook.com/p/Centro-de-Salud-San-Juan-de-Dios-Pisco-61576125963389/" target="_blank" rel="noopener noreferrer">Síguenos en Facebook para conocer campañas y actividades.</a></p></div></article>
                 </div>
             </div>
-            <section class="contact-form-card" aria-labelledby="form-title"><h2 id="form-title">Envíanos un mensaje</h2><p>Completa tus datos y cuéntanos cómo podemos ayudarte.</p>
-                <form class="contact-form" id="contactForm"><label>Nombre completo<input type="text" name="nombre" autocomplete="name" required></label><label>Correo electrónico<input type="email" name="correo" autocomplete="email" required></label><label>Mensaje<textarea name="mensaje" required></textarea></label><button class="btn btn-primary" type="submit">Enviar consulta</button><p class="contact-form-status" id="contactStatus" role="status"></p></form>
+            <section class="contact-form-card privacy-card" aria-labelledby="privacy-title"><span class="privacy-card-icon" aria-hidden="true">⌾</span><h2 id="privacy-title">Tu privacidad es importante</h2><p>Esta página es informativa y no registra DNI, resultados médicos, direcciones ni otros datos personales.</p><p>Para realizar una consulta, utiliza los canales oficiales del centro y evita enviar información clínica por redes sociales.</p><a class="btn btn-primary" href="tel:+5156460015">Llamar al centro <span aria-hidden="true">→</span></a>
             </section>
         </div></section>
         <section class="emergency-section" aria-labelledby="emergency-title">
@@ -72,6 +73,5 @@
     </main>
     <footer class="site-footer"><div class="footer-main"><div class="footer-brand"><a href="index.html" class="brand"><div class="brand-icon">✚</div><div class="brand-text"><strong>San Juan de Dios</strong><small>Centro de Salud</small></div></a><p>Atención cercana, profesional y pensada para el bienestar de nuestros pacientes.</p></div><div class="footer-column"><h3>Navegación</h3><a href="index.html">Inicio</a><a href="especialidades.html">Especialidades</a><a href="servicios.html">Servicios</a></div><div class="footer-column"><h3>Información</h3><a href="contacto.html">Contacto</a><a href="promociones.html">Campañas de salud</a></div></div><div class="footer-bottom"><span>© <span data-current-year>2026</span> Centro de Salud San Juan de Dios.</span><span>Atención con dedicación y compromiso.</span></div></footer>
     <script src="js/main.js"></script>
-    <script>document.getElementById('contactForm').addEventListener('submit', function (event) { event.preventDefault(); document.getElementById('contactStatus').textContent = 'Gracias. Tu consulta fue registrada correctamente.'; this.reset(); });</script>
 </body>
 </html>
